@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <rect width="1200" height="800" fill="#111"/>
+  <g fill="#333">
+    <rect x="40" y="40" width="1120" height="720" rx="12" fill="#0b0b0b"/>
+  </g>
+  <text x="50%" y="50%" dy="8" text-anchor="middle" fill="#666" font-family="Poppins, sans-serif" font-size="36">Image unavailable</text>
+</svg>

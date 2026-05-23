@@ -1,0 +1,318 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>The Luxury Interiors — Premium Wallpapers & Panels in Delhi</title>
+    <meta name="description" content="Premium wallpapers, WPC panels, decorative panels and modern interior surfaces in Delhi." />
+    <meta name="keywords" content="luxury wallpapers, WPC panels, decorative panels, Delhi, interior surfaces" />
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;800&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              primary: '#0F0F0F',
+              secondary: '#1A1A1A',
+              gold: '#C8A97E',
+              warm: '#F5F1EB',
+              accent: '#8B7355'
+            },
+            fontFamily: {
+              display: ['"Playfair Display"','serif'],
+              sans: ['Poppins','sans-serif']
+            }
+          }
+        }
+      }
+    </script>
+
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/custom.css">
+    <style>
+      :root{--primary:#0F0F0F;--secondary:#1A1A1A;--gold:#C8A97E;--warm:#F5F1EB;}
+      body{background:var(--primary);color:var(--warm);}
+    </style>
+    <meta name="theme-color" content="#0F0F0F">
+  </head>
+  <body class="antialiased font-sans leading-relaxed">
+
+    <!-- Preloader -->
+    <div id="preloader" class="fixed inset-0 z-50 flex items-center justify-center bg-gradient-to-b from-black to-[#0b0b0b]">
+      <div class="text-center">
+        <div class="w-20 h-20 rounded-full border-4 border-gold animate-spin" style="border-top-color:transparent;"></div>
+        <h1 class="mt-4 font-display text-2xl">The Luxury Interiors</h1>
+      </div>
+    </div>
+
+    <!-- Navbar -->
+    <header id="navbar" class="fixed w-full top-0 left-0 z-40 transition-all">
+      <div class="max-w-7xl mx-auto px-6 py-5 flex items-center justify-between">
+        <a href="#home" class="text-warm font-display text-lg">The Luxury Interiors</a>
+        <nav class="hidden md:flex gap-8 text-sm items-center">
+          <a href="#collections" class="hover:text-gold">Collections</a>
+          <a href="#services" class="hover:text-gold">Services</a>
+          <a href="#gallery" class="hover:text-gold">Gallery</a>
+          <a href="#about" class="hover:text-gold">About</a>
+          <a href="#testimonials" class="hover:text-gold">Testimonials</a>
+          <a href="#contact" class="py-2 px-4 rounded bg-gradient-to-r from-[#C8A97E] to-[#8B7355] text-[#0F0F0F]">Get Consultation</a>
+        </nav>
+        <div class="md:hidden">
+          <button id="hamburger" class="p-2 rounded border border-white/10">
+            <svg width="24" height="24" fill="none" viewBox="0 0 24 24" stroke="currentColor" class="text-warm"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+          </button>
+        </div>
+      </div>
+      <div id="mobileMenu" class="hidden md:hidden bg-[#0b0b0b]/95 px-6 py-4">
+        <a class="block py-2" href="#collections">Collections</a>
+        <a class="block py-2" href="#services">Services</a>
+        <a class="block py-2" href="#gallery">Gallery</a>
+        <a class="block py-2" href="#about">About</a>
+        <a class="block py-2" href="#testimonials">Testimonials</a>
+        <a class="block py-2" href="#contact">Contact</a>
+      </div>
+    </header>
+
+    <!-- Floating WhatsApp CTA -->
+    <a id="whatsappFloat" target="_blank" href="https://wa.me/919319346372?text=Hello%20The%20Luxury%20Interiors%2C%20I%20would%20like%20to%20know%20more%20about%20your%20premium%20wallpaper%20and%20panel%20collections." class="fixed bottom-6 right-6 z-50 w-14 h-14 rounded-full flex items-center justify-center shadow-lg" style="background:linear-gradient(45deg,#25D366,#128C7E)">
+      <img src="assets/img/whatsapp.svg" alt="WhatsApp" class="w-7 h-7" onerror="this.onerror=null;this.src='assets/img/placeholder.svg'" />
+    </a>
+
+    <!-- HERO -->
+    <section id="home" data-aos="fade-in" class="relative h-screen flex items-center justify-start" style="background-image:url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1800&q=80');background-size:cover;background-position:center;">
+      <div class="absolute inset-0 bg-gradient-to-b from-black/50 to-black/70"></div>
+      <div class="container mx-auto px-6 relative z-10">
+        <div class="max-w-3xl py-24">
+          <h1 id="heroTitle" class="font-display text-4xl md:text-6xl leading-tight text-warm">Transform Walls Into Luxury Statements</h1>
+          <p class="mt-6 text-lg text-warm/80">Premium wallpapers, WPC panels, and luxury interior surface solutions for modern spaces.</p>
+          <div class="mt-8 flex gap-4">
+            <a href="#collections" class="inline-block py-3 px-6 rounded bg-gradient-to-r from-[#C8A97E] to-[#8B7355] text-[#0F0F0F]">Explore Collections</a>
+            <a href="#contact" class="inline-block py-3 px-6 rounded border border-white/10">Get Free Consultation</a>
+          </div>
+        </div>
+      </div>
+      <div class="absolute bottom-8 w-full flex items-center justify-center z-20">
+        <div class="text-warm/60 animate-bounce">Scroll</div>
+      </div>
+    </section>
+
+    <!-- Featured Collections -->
+    <section id="collections" data-aos="fade-up" class="py-20">
+      <div class="max-w-7xl mx-auto px-6">
+        <h2 class="font-display text-3xl mb-8">Featured Collections</h2>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <a href="#" class="group block overflow-hidden rounded-md card-glass" data-aos="zoom-in">
+            <div class="relative h-64 overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80" class="w-full h-full object-cover" onerror="this.onerror=null;this.src='assets/img/placeholder.svg'">
+              <div class="absolute inset-0 bg-gradient-to-t from-black/40 to-black/10 opacity-90"></div>
+              <div class="absolute bottom-4 left-4 text-warm">
+                <h3 class="font-display text-xl">Luxury Wallpapers</h3>
+              </div>
+            </div>
+          </a>
+          <a href="#" class="group block overflow-hidden rounded-md card-glass" data-aos="zoom-in">
+            <div class="relative h-64 overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1551218808-94e220e084d2?auto=format&fit=crop&w=1400&q=80" class="w-full h-full object-cover" onerror="this.onerror=null;this.src='assets/img/placeholder.svg'">
+              <div class="absolute inset-0 bg-gradient-to-t from-black/40 to-black/10 opacity-90"></div>
+              <div class="absolute bottom-4 left-4 text-warm">
+                <h3 class="font-display text-xl">WPC Panels</h3>
+              </div>
+            </div>
+          </a>
+          <a href="#" class="group block overflow-hidden rounded-md card-glass" data-aos="zoom-in">
+            <div class="relative h-64 overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1493666438817-866a91353ca9?auto=format&fit=crop&w=1400&q=80" class="w-full h-full object-cover" onerror="this.onerror=null;this.src='assets/img/placeholder.svg'">
+              <div class="absolute inset-0 bg-gradient-to-t from-black/40 to-black/10 opacity-90"></div>
+              <div class="absolute bottom-4 left-4 text-warm">
+                <h3 class="font-display text-xl">Decorative Panels</h3>
+              </div>
+            </div>
+          </a>
+          <a href="#" class="group block overflow-hidden rounded-md card-glass" data-aos="zoom-in">
+            <div class="relative h-64 overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1550583724-b2693b81f9f2?auto=format&fit=crop&w=1400&q=80" class="w-full h-full object-cover" onerror="this.onerror=null;this.src='assets/img/placeholder.svg'">
+              <div class="absolute inset-0 bg-gradient-to-t from-black/40 to-black/10 opacity-90"></div>
+              <div class="absolute bottom-4 left-4 text-warm">
+                <h3 class="font-display text-xl">PVC Panels</h3>
+              </div>
+            </div>
+          </a>
+          <a href="#" class="group block overflow-hidden rounded-md card-glass" data-aos="zoom-in">
+            <div class="relative h-64 overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=1400&q=80" class="w-full h-full object-cover" onerror="this.onerror=null;this.src='assets/img/placeholder.svg'">
+              <div class="absolute inset-0 bg-gradient-to-t from-black/40 to-black/10 opacity-90"></div>
+              <div class="absolute bottom-4 left-4 text-warm">
+                <h3 class="font-display text-xl">Wooden Textures</h3>
+              </div>
+            </div>
+          </a>
+          <a href="#" class="group block overflow-hidden rounded-md card-glass" data-aos="zoom-in">
+            <div class="relative h-64 overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1549187774-b4a8b6f3d3bb?auto=format&fit=crop&w=1400&q=80" class="w-full h-full object-cover" onerror="this.onerror=null;this.src='assets/img/placeholder.svg'">
+              <div class="absolute inset-0 bg-gradient-to-t from-black/40 to-black/10 opacity-90"></div>
+              <div class="absolute bottom-4 left-4 text-warm">
+                <h3 class="font-display text-xl">Modern Wall Designs</h3>
+              </div>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section id="services" data-aos="fade-up" class="py-20 bg-[#0b0b0b]">
+      <div class="max-w-7xl mx-auto px-6">
+        <h2 class="font-display text-3xl mb-8">Why Choose Us</h2>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div class="p-0 rounded overflow-hidden card-glass" data-aos="fade-up">
+            <img src="https://images.unsplash.com/photo-1549187774-b4a8b6f3d3bb?auto=format&fit=crop&w=1200&q=80" class="w-full h-40 object-cover" onerror="this.onerror=null;this.src='assets/img/placeholder.svg'">
+            <div class="p-6">
+              <h4 class="font-display text-xl">Premium Quality Materials</h4>
+              <p class="mt-2 text-sm text-warm/80">Carefully sourced materials for longevity and finish.</p>
+            </div>
+          </div>
+          <div class="p-0 rounded overflow-hidden card-glass" data-aos="fade-up">
+            <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1200&q=80" class="w-full h-40 object-cover" onerror="this.onerror=null;this.src='assets/img/placeholder.svg'">
+            <div class="p-6">
+              <h4 class="font-display text-xl">Huge Collection</h4>
+              <p class="mt-2 text-sm text-warm/80">Extensive designs across wallpapers, WPC, PVC and more.</p>
+            </div>
+          </div>
+          <div class="p-0 rounded overflow-hidden card-glass" data-aos="fade-up">
+            <img src="https://images.unsplash.com/photo-1505691723518-34f3d25f7f3b?auto=format&fit=crop&w=1200&q=80" class="w-full h-40 object-cover" onerror="this.onerror=null;this.src='assets/img/placeholder.svg'">
+            <div class="p-6">
+              <h4 class="font-display text-xl">Expert Installation</h4>
+              <p class="mt-2 text-sm text-warm/80">Trained teams for perfect, on-time installs.</p>
+            </div>
+          </div>
+          <div class="p-0 rounded overflow-hidden card-glass" data-aos="fade-up">
+            <img src="https://images.unsplash.com/photo-1550583724-b2693b81f9f2?auto=format&fit=crop&w=1200&q=80" class="w-full h-40 object-cover" onerror="this.onerror=null;this.src='assets/img/placeholder.svg'">
+            <div class="p-6">
+              <h4 class="font-display text-xl">Affordable Luxury</h4>
+              <p class="mt-2 text-sm text-warm/80">Premium looks without the premium markup.</p>
+            </div>
+          </div>
+          <div class="p-0 rounded overflow-hidden card-glass" data-aos="fade-up">
+            <img src="https://images.unsplash.com/photo-1493666438817-866a91353ca9?auto=format&fit=crop&w=1200&q=80" class="w-full h-40 object-cover" onerror="this.onerror=null;this.src='assets/img/placeholder.svg'">
+            <div class="p-6">
+              <h4 class="font-display text-xl">Modern Designs</h4>
+              <p class="mt-2 text-sm text-warm/80">Contemporary styles inspired by modern architecture.</p>
+            </div>
+          </div>
+          <div class="p-0 rounded overflow-hidden card-glass" data-aos="fade-up">
+            <img src="https://images.unsplash.com/photo-1551218808-94e220e084d2?auto=format&fit=crop&w=1200&q=80" class="w-full h-40 object-cover" onerror="this.onerror=null;this.src='assets/img/placeholder.svg'">
+            <div class="p-6">
+              <h4 class="font-display text-xl">Quick Service</h4>
+              <p class="mt-2 text-sm text-warm/80">Fast turnaround to match project timelines.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Before / After Slider -->
+    <section id="beforeafter" data-aos="fade-up" class="py-20">
+      <div class="max-w-6xl mx-auto px-6">
+        <h2 class="font-display text-3xl mb-8">Before / After Transformations</h2>
+        <div class="relative overflow-hidden rounded-lg" data-aos="fade-up">
+          <img src="https://images.unsplash.com/photo-1580587771525-78b9dba3b914?auto=format&fit=crop&w=1400&q=80" alt="after" class="w-full h-96 object-cover" onerror="this.onerror=null;this.src='assets/img/placeholder.svg'">
+          <div id="beforeOverlay" class="absolute top-0 left-0 h-full overflow-hidden" style="width:50%">
+            <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=1400&q=80" alt="before" class="w-full h-96 object-cover" onerror="this.onerror=null;this.src='assets/img/placeholder.svg'">
+          </div>
+          <input id="baRange" type="range" min="0" max="100" value="50" class="absolute left-0 right-0 bottom-4 mx-auto w-1/2 z-20">
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery -->
+    <section id="gallery" data-aos="fade-up" class="py-20 bg-[#0b0b0b]">
+      <div class="max-w-7xl mx-auto px-6">
+        <h2 class="font-display text-3xl mb-6">Gallery</h2>
+        <div class="flex gap-3 mb-6">
+          <button class="filter-btn px-4 py-2 rounded bg-white/5" data-filter="all">All</button>
+          <button class="filter-btn px-4 py-2 rounded bg-white/5" data-filter="living">Living Rooms</button>
+          <button class="filter-btn px-4 py-2 rounded bg-white/5" data-filter="bedroom">Bedrooms</button>
+          <button class="filter-btn px-4 py-2 rounded bg-white/5" data-filter="tv">TV Panels</button>
+        </div>
+        <div id="masonry" class="columns-1 sm:columns-2 lg:columns-3 gap-4">
+          <img class="w-full mb-4 rounded-lg cursor-pointer" data-cat="living" src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=60" loading="lazy" onerror="this.onerror=null;this.src='assets/img/placeholder.svg'">
+          <img class="w-full mb-4 rounded-lg cursor-pointer" data-cat="bedroom" src="https://images.unsplash.com/photo-1505691723518-34f3d25f7f3b?auto=format&fit=crop&w=800&q=60" loading="lazy" onerror="this.onerror=null;this.src='assets/img/placeholder.svg'">
+          <img class="w-full mb-4 rounded-lg cursor-pointer" data-cat="tv" src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=800&q=60" loading="lazy" onerror="this.onerror=null;this.src='assets/img/placeholder.svg'">
+          <img class="w-full mb-4 rounded-lg cursor-pointer" data-cat="living" src="https://images.unsplash.com/photo-1549187774-b4a8b6f3d3bb?auto=format&fit=crop&w=800&q=60" loading="lazy" onerror="this.onerror=null;this.src='assets/img/placeholder.svg'">
+          <img class="w-full mb-4 rounded-lg cursor-pointer" data-cat="bedroom" src="https://images.unsplash.com/photo-1493666438817-866a91353ca9?auto=format&fit=crop&w=800&q=60" loading="lazy" onerror="this.onerror=null;this.src='assets/img/placeholder.svg'">
+          <img class="w-full mb-4 rounded-lg cursor-pointer" data-cat="tv" src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=800&q=60" loading="lazy" onerror="this.onerror=null;this.src='assets/img/placeholder.svg'">
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testimonials" data-aos="fade-up" class="py-20">
+      <div class="max-w-5xl mx-auto px-6 text-center">
+        <h2 class="font-display text-3xl mb-8">What Our Clients Say</h2>
+        <div id="testSlider" class="relative">
+          <div class="testimonial p-8 rounded-md card-glass">
+            <p class="text-lg">"Exceptional quality and amazing installation. Our living room transformed."</p>
+            <p class="mt-4 font-semibold">— R. Sharma, Delhi</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact / Lead Form -->
+    <section id="contact" data-aos="fade-up" class="py-20 bg-[#0b0b0b]">
+      <div class="max-w-4xl mx-auto px-6">
+        <h2 class="font-display text-3xl mb-6">Get A Free Consultation</h2>
+        <form id="leadForm" class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <input name="name" placeholder="Name" required class="p-3 rounded bg-white/5" />
+          <input name="phone" placeholder="Phone Number" required class="p-3 rounded bg-white/5" />
+          <input name="email" placeholder="Email" type="email" required class="p-3 rounded bg-white/5" />
+          <select name="projectType" class="p-3 rounded bg-white/5">
+            <option value="Luxury Wallpapers">Luxury Wallpapers</option>
+            <option value="WPC Panels">WPC Panels</option>
+            <option value="Decorative Panels">Decorative Panels</option>
+            <option value="PVC Panels">PVC Panels</option>
+            <option value="Wooden Textures">Wooden Textures</option>
+            <option value="Full Interior">Full Interior Project</option>
+          </select>
+          <input name="budget" placeholder="Budget (approx.)" class="p-3 rounded bg-white/5" />
+          <textarea name="message" placeholder="Message" class="sm:col-span-2 p-3 rounded bg-white/5"></textarea>
+          <div class="sm:col-span-2 flex gap-4 items-center">
+            <button id="submitBtn" type="submit" class="py-3 px-6 rounded bg-gradient-to-r from-[#C8A97E] to-[#8B7355]">Send & Chat</button>
+            <div id="formStatus" class="text-sm text-warm/80"></div>
+          </div>
+        </form>
+
+        <div class="mt-8">
+          <h3 class="font-display text-xl mb-2">Visit Our Showroom</h3>
+          <div class="w-full h-64 rounded overflow-hidden">
+            <iframe class="w-full h-full" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14061.079950203573!2d77.2090!3d28.6139!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjjCsDM2JzUyLjAiTiA3N8KwMTInMzIuMyJF!5e0!3m2!1sen!2sin!4v1600000000000!5m2!1sen!2sin" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-8">
+      <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-start gap-6">
+        <div>
+          <h4 class="font-display text-xl">The Luxury Interiors</h4>
+          <p class="text-sm text-warm/80 mt-2">Premium wallpapers & interior surfaces — Delhi</p>
+        </div>
+        <div class="text-sm text-warm/80">
+          <p>Phone: +91 93193 46372</p>
+          <p>Email: info@theluxuryinteriors.example</p>
+        </div>
+      </div>
+    </footer>
+
+    <div id="lightbox" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/80">
+      <img id="lightboxImg" src="" class="max-h-[80vh] max-w-[90vw] rounded" />
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.4/gsap.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script src="assets/js/main.js" defer></script>
+  </body>
+</html>
